@@ -63,6 +63,6 @@ A P controller is not sufficient; the PI controller brings the speed to 599.4 ra
 
 ## Author
 
-Omar Noman — Electromechanical Energy Conversion Course Project.
+Omar Almoalmi — Electromechanical Energy Conversion Course Project.
 
 
