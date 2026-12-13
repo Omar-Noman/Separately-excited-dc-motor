@@ -33,8 +33,6 @@ A MATLAB/Simulink course project that models a separately excited DC motor suppl
 | Moment of inertia | `J` | 0.21 | kg·m² |
 | Viscous friction coefficient | `Bm` | 1.074 × 10⁻⁶ | N·m·s/rad |
 
-These parameter values are adopted from the reference course report listed in [References](References.md). They are not claimed to be independently measured or manufacturer-verified values.
-
 ## Mathematical model
 
 The field-circuit equation is:
@@ -67,33 +65,9 @@ Angular displacement is calculated from:
 \frac{d\theta}{dt}=\omega
 \]
 
-## Repository structure
 
-```text
-Separately-excited-dc-motor/
-├── README.md
-├── References.md
-├── MATLAB/
-│   ├── dc_motor_from_report.m
-│   └── build_dc_motor_simulink_models.m
-├── Simulink/
-│   ├── DC_Motor_Open_Loop_Report.slx       # Add from MATLAB Online
-│   └── DC_Motor_PI_Control_Report.slx      # Add from MATLAB Online
-├── Results/                                # Add exported plots and screenshots
-└── Report/                                 # Add your final project report
-```
 
-## How to run
 
-### 1. Numerical MATLAB simulation
-
-Open MATLAB Online or desktop MATLAB. Set the Current Folder to the repository folder, then open and run:
-
-```matlab
-dc_motor_from_report
-```
-
-The script runs the open-loop and PI-controlled numerical simulations and produces response plots.
 
 ### 2. Generate the Simulink models
 
@@ -138,6 +112,4 @@ Treat these as comparison values, not guaranteed outputs. Record your own MATLAB
 
 Omar Noman — Electromechanical Energy Conversion Course Project.
 
-## License
 
-No license has been selected. Unless a license is added, the repository's default copyright applies; others do not automatically receive permission to reuse the code.
