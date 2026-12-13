@@ -1,6 +1,6 @@
 
-%% SEPARATELY EXCITED DC MOTOR
-% Based on the uploaded engineering report
+%% Closed loop DC Motor With PI Control
+
 % Open-loop and PI-controlled closed-loop simulation
 
 clear;
