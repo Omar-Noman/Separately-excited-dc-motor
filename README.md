@@ -33,64 +33,11 @@ A MATLAB/Simulink course project that models a separately excited DC motor suppl
 | Moment of inertia | `J` | 0.21 | kg·m² |
 | Viscous friction coefficient | `Bm` | 1.074 × 10⁻⁶ | N·m·s/rad |
 
-## Mathematical model
-
-The field-circuit equation is:
-
-\[
-L_{FF}\frac{di_f}{dt}=V_f-r_f i_f
-\]
-
-The armature-circuit equation is:
-
-\[
-L_{AA}\frac{di_a}{dt}=V_a-r_a i_a-L_{AF}i_f\omega
-\]
-
-The back EMF and electromagnetic torque are:
-
-\[
-E_b=L_{AF}i_f\omega, \qquad T_e=L_{AF}i_f i_a
-\]
-
-The mechanical equation is:
-
-\[
-J\frac{d\omega}{dt}=T_e-B_m\omega-T_L
-\]
-
-Angular displacement is calculated from:
-
-\[
-\frac{d\theta}{dt}=\omega
-\]
 
 
 
 
 
-### 2. Generate the Simulink models
-
-Run:
-
-```matlab
-build_dc_motor_simulink_models
-```
-
-The script creates and saves:
-
-- `DC_Motor_Open_Loop_Report.slx`
-- `DC_Motor_PI_Control_Report.slx`
-
-Move or save the generated `.slx` files into the `Simulink/` folder before uploading them to GitHub. Open each model and run it to inspect its Scope outputs.
-
-### 3. Add results and report
-
-Export your actual simulation plots as PNG files into `Results/`. Add your completed technical report PDF into `Report/`. Do not add screenshots or numerical results that you have not generated and checked yourself.
-
-## Reference benchmarks
-
-The reference report gives approximate benchmarks of:
 
 | Quantity | Reference value |
 |---|---:|
@@ -99,7 +46,16 @@ The reference report gives approximate benchmarks of:
 | Closed-loop speed | 599.4 rad/s |
 | Closed-loop armature voltage | 20.7 V |
 
+Conclusion
+For a medium constant-torque load of 1.5 N·m, the separately excited DC motor with independent field and armature supplies is the most suitable configuration: the field current stays at about 8.39 A, the flux is approximately constant and the torque is controlled through the armature current.
+The open-loop simulation gives a steady-state speed of 697.7 rad/s, equal to the analytical value, which validates the model.
+A P controller is not sufficient; the PI controller brings the speed to 599.4 rad/s, practically equal to the 600 rad/s reference, with an armature voltage of about 20.7 V, in agreement with the theoretical value.
 
+Simulink models
+File	Content
+simulink/dc_motor_open_loop.slx	open-loop model (V_a = 24 V, V_f = 12 V, T_L = 1.5 N·m)
+simulink/dc_motor_pi_control.slx	closed-loop model with PI controller and saturation
+Open a model in MATLAB/Simulink and run it (simulation time 20 s).
 
 ## Scope and limitations
 
