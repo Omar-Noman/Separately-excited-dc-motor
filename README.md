@@ -46,7 +46,7 @@ A MATLAB/Simulink course project that models a separately excited DC motor suppl
 | Closed-loop speed | 599.4 rad/s |
 | Closed-loop armature voltage | 20.7 V |
 
-##Conclusion
+## Conclusion
 
 For a medium constant-torque load of 1.5 N·m, the separately excited DC motor with independent field and armature supplies is the most suitable configuration: the field current stays at about 8.39 A, the flux is approximately constant and the torque is controlled through the armature current.
 The open-loop simulation gives a steady-state speed of 697.7 rad/s, equal to the analytical value, which validates the model.
