@@ -46,16 +46,13 @@ A MATLAB/Simulink course project that models a separately excited DC motor suppl
 | Closed-loop speed | 599.4 rad/s |
 | Closed-loop armature voltage | 20.7 V |
 
-Conclusion
+##Conclusion
+
 For a medium constant-torque load of 1.5 N·m, the separately excited DC motor with independent field and armature supplies is the most suitable configuration: the field current stays at about 8.39 A, the flux is approximately constant and the torque is controlled through the armature current.
 The open-loop simulation gives a steady-state speed of 697.7 rad/s, equal to the analytical value, which validates the model.
 A P controller is not sufficient; the PI controller brings the speed to 599.4 rad/s, practically equal to the 600 rad/s reference, with an armature voltage of about 20.7 V, in agreement with the theoretical value.
 
-Simulink models
-File	Content
-simulink/dc_motor_open_loop.slx	open-loop model (V_a = 24 V, V_f = 12 V, T_L = 1.5 N·m)
-simulink/dc_motor_pi_control.slx	closed-loop model with PI controller and saturation
-Open a model in MATLAB/Simulink and run it (simulation time 20 s).
+
 
 ## Scope and limitations
 
