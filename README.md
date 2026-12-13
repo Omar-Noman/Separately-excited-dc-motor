@@ -99,7 +99,7 @@ The reference report gives approximate benchmarks of:
 | Closed-loop speed | 599.4 rad/s |
 | Closed-loop armature voltage | 20.7 V |
 
-Treat these as comparison values, not guaranteed outputs. Record your own MATLAB/Simulink results and discuss any differences. The source report contains a small inconsistency between its theoretical closed-loop armature-current calculation (about 44.7 A) and a later stated simulation value (46.3 A); verify the value obtained from your model rather than copying both as if they agreed.
+
 
 ## Scope and limitations
 
