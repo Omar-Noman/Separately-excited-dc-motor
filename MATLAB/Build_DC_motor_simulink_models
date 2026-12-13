@@ -1,5 +1,4 @@
 %% BUILD SIMULINK MODELS: SEPARATELY EXCITED DC MOTOR
-% Based on the uploaded report:
 % "Modelling and Control of a Separately Excited DC Motor in MATLAB/Simulink"
 %
 % This script creates two Simulink models in the current MATLAB folder:
